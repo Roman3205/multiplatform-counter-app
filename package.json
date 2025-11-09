@@ -1,8 +1,8 @@
 {
   "name": "quasar-project",
   "version": "0.0.1",
-  "description": "A Quasar Project",
-  "productName": "Quasar App",
+  "description": "Counter",
+  "productName": "Counter",
   "author": "Roman",
   "type": "module",
   "private": true,
@@ -19,8 +19,10 @@
     "vue-router": "^4.0.0"
   },
   "devDependencies": {
+    "@electron/packager": "^18.4.4",
     "@quasar/app-vite": "^2.1.0",
     "autoprefixer": "^10.4.2",
+    "electron": "^39.1.1",
     "postcss": "^8.4.14"
   },
   "engines": {
